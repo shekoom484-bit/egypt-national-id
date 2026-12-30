@@ -1,0 +1,25 @@
+{
+  "name": "egypt-national-id",
+  "version": "0.1.0",
+  "description": "قراءة والتحقق من الرقم القومي المصري (١٤ رقماً): تاريخ الميلاد، النوع، ومحافظة الميلاد — Egyptian national ID parser, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["egypt", "national-id", "egyptian", "validator", "parser", "arabic", "الرقم القومي", "مصر"],
+  "engines": { "node": ">=18" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" },
+  "repository": { "type": "git", "url": "git+https://github.com/shekoom484-bit/egypt-national-id.git" },
+  "homepage": "https://shekoom484-bit.github.io/egypt-national-id/",
+  "bugs": { "url": "https://github.com/shekoom484-bit/egypt-national-id/issues" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "node scripts/build-demo.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": { "esbuild": "^0.24.2", "typescript": "^5.7.2", "vitest": "^3.0.0", "@types/node": "^22.10.2" }
+}
