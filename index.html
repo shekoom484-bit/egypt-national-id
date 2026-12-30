@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الرقم القومي المصري — قراءة وتحقّق</title>
+    <meta name="description" content="أداة مجانية لقراءة الرقم القومي المصري: تاريخ الميلاد، النوع، محافظة الميلاد، والعمر. كل الحساب في المتصفح ولا يُرسل أي شيء." />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e3a8a'/%3E%3Cpath d='M16 7l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9v-6z' fill='white'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>الرقم القومي المصري</h1>
+      <p class="muted">١٤ رقماً: أول رقم قرن الميلاد، بعده تاريخ الميلاد، ثم كود المحافظة، ثم المسلسل والنوع، وآخر رقم تحقق.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <label>الرقم القومي
+          <input id="id" inputmode="numeric" placeholder="2XXXXXXXXXXXXX" dir="ltr" value="29902140100115" maxlength="20" />
+        </label>
+        <p id="status" class="status"></p>
+        <ul id="errors" class="errors"></ul>
+        <div class="facts" id="facts"></div>
+        <button id="sample" class="ghost" type="button">جرّب رقماً عشوائياً</button>
+      </section>
+
+      <section class="card">
+        <h2>معنى الأرقام</h2>
+        <table>
+          <tbody>
+            <tr><td>الرقم ١</td><td>قرن الميلاد: ٢ = ١٩٠٠–١٩٩٩، ٣ = ٢٠٠٠–٢٠٩٩</td></tr>
+            <tr><td>الأرقام ٢–٧</td><td>تاريخ الميلاد بصيغة YYMMDD</td></tr>
+            <tr><td>الأرقام ٨–٩</td><td>كود محافظة الميلاد (٨٨ = خارج الجمهورية)</td></tr>
+            <tr><td>الأرقام ١٠–١٣</td><td>مسلسل فريد، والرقم ١٣ فردي للذكر وزوجي للأنثى</td></tr>
+            <tr><td>الرقم ١٤</td><td>رقم تحقق — بيُعرض ولا يُستخدم للحكم على صحة الرقم</td></tr>
+          </tbody>
+        </table>
+        <p class="muted small">
+          خانة التحقق في الرقم ١٤ مفيش لها خوارزمية منشورة رسمياً، والتطبيقات المجتمعية بتختلف فيها
+          (Luhn في ناس، وموزون mod 11 في ناس تانية)، وبعض الأرقام الحقيقية بتفشل في الاتنين.
+          عشان كده الأداة بتتحقق من البنية والتاريخ والمحافظة، وبتعرض رقم التحقق من غير ما ترفض بسببه.
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        <a href="https://github.com/shekoom484-bit/egypt-national-id">الكود على GitHub</a> · مكتبة TypeScript بنفس المنطق،
+        بدون اعتماديات، ومع اختبارات. مفيش أي بيانات بتتسجل أو بتتبعت.
+      </p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
