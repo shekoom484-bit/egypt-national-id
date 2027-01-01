@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/egypt-national-id/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/egypt-national-id/actions/workflows/ci.yml)
+
 # egypt-national-id — الرقم القومي المصري: قراءة وتحقّق
 
 **English summary:** Read and validate the 14-digit Egyptian national ID: birth date, age, gender, and governorate of birth, with clear Arabic reasons when a number is malformed. Zero dependencies, works in Node and the browser, accepts Arabic-Indic digits. 13 tests. The check digit (digit 14) is exposed but never used to reject a number, because Egypt publishes no algorithm for it and the community schemes disagree — that limit is documented instead of hidden.
